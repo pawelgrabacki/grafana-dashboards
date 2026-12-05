@@ -8,7 +8,7 @@ data source, so no real data is needed.
 > running in Docker Desktop on Windows.
  
  
-## [Devlog](devlog.md)
+## [Devlog](DEVLOG.md)
  
 ## Useful links
  
