@@ -7,7 +7,7 @@ needed: panels use static content or Grafana's built-in **TestData** data source
 > **Status:** currently tested only locally, on the Dockerised Grafana image (`grafana/grafana:latest`)
 > running in Docker Desktop on Windows.
  
-## [Devlog](DEVLOG.md)
+[Devlog](DEVLOG.md)
  
 ## Useful links
  
