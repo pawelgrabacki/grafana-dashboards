@@ -7,12 +7,6 @@ data source, so no real data is needed.
 > **Status:** currently tested only locally, on the Dockerised Grafana image (`grafana/grafana:latest`)
 > running in Docker Desktop on Windows.
  
-## Add or change a dashboard
- 
-1. Build or edit the dashboard in Grafana.
-2. Choose **Export → Export as JSON**. Keep **"Export the dashboard to use in another instance"** switched **off**.
-3. Save the file in `dashboards/`, one file per dashboard.
-4. Commit and push.
  
 ## [Devlog](devlog.md)
  
