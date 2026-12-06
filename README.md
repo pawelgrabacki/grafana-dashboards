@@ -1,7 +1,7 @@
 # Grafana Dashboards
  
 A practice repo for learning Grafana. Dashboards are stored as JSON files in `dashboards/` and imported
-by hand into a local Grafana running in Docker (**Dashboards → New → Import**). No real data source is
+by hand into a local Grafana running in Docker (**Dashboards -> New -> Import**). No real data source is
 needed: panels use static content or Grafana's built-in **TestData** data source.
  
 > **Status:** currently tested only locally, on the Dockerised Grafana image (`grafana/grafana:latest`)
